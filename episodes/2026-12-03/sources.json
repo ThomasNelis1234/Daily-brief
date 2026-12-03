@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-03",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Frontier Open Weight Model - Amazon Ergo",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/products/ergo/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Amazon Ergo enters open-weight AI race with 1.1-trillion-parameter model",
+   "publisher": "Business Standard",
+   "url": "https://www.business-standard.com/technology/tech-news/amazon-ergo-enters-open-weight-ai-race-with-1-1-trillion-parameter-model-126120200316_1.html",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "AI News Today (Dec 2, 2026): Amazon, OpenAI & More",
+   "publisher": "Kill The AI",
+   "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "OpenAI's pre-release GPT-6.2 Astra was easier to jailbreak than its predecessor, UK government testers found",
+   "publisher": "VentureBeat",
+   "url": "https://venturebeat.com/security/openais-pre-release-gpt-6-2-astra-was-easier-to-jailbreak-than-its-predecessor-uk-government-testers-found",
+   "date": "2026-11-18"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "Everything That Happened in AI Today Wednesday, December 2",
+   "publisher": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S6",
+   "section": "politics",
+   "title": "Belgian MR leader Bouchez says monitoring report confirms spending increase problem",
+   "publisher": "News Minimalist (summarising La Libre)",
+   "url": "https://www.newsminimalist.com/articles/belgian-mr-leader-bouchez-says-monitoring-report-confirms-spending-increase-problem-9ebc4452",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Coalition Talks Resume Thursday Based on Updated Figures, Say La Libre.be",
+   "publisher": "World Today Journal",
+   "url": "https://world-today-journal.com/coalition-talks-resume-thursday-based-on-updated-figures-say-la-libre-be/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "Vooruit may rejoin Belgian coalition budget talks on 3 December",
+   "publisher": "Pollar News",
+   "url": "https://pollar.news/en/event/vooruit-may-rejoin-arizona-talks",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "Federal government's 2027 emergency budget approved for 3 months",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2432391/federal-governments-2027-emergency-budget-approved-for-3-months",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "US and Europe work on peace concepts for Moscow as senators push back on Kushner and Witkoff",
+   "publisher": "Euromaidan Press",
+   "url": "https://euromaidanpress.com/2026/12/02/us-and-europe-work-on-peace-concepts-for-moscow-as-senators-push-back-on-kushner-and-witkoff/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Iran Says Tanker Catches Fire After Hitting Sea Mine in Strait of Hormuz",
+   "publisher": "gCaptain (Reuters)",
+   "url": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S12",
+   "section": "energy",
+   "title": "Future-proofing Europe's energy system",
+   "publisher": "European Commission",
+   "url": "https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S13",
+   "section": "energy",
+   "title": "European Commission seeks to scrap fixed gas storage targets",
+   "publisher": "dpa via Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/european-commission-seeks-scrap-fixed-153349384.html",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S14",
+   "section": "energy",
+   "title": "EU proposes scrapping 90% winter gas storage targets",
+   "publisher": "PiQ Markets",
+   "url": "https://piqmarkets.com/story/eu-proposes-scrapping-90-winter-gas-storage-targets",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "EU Proposes Scrapping Mandatory Gas Storage Targets in a Sweeping Energy Security Overhaul Built on Joint Risk Assessments",
+   "publisher": "GSM Global News",
+   "url": "https://gsmglobalnews.com/article/d20261202-eugas1.html",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "EU Gas Falls Near €82.50 Even as Crude Extends Rally",
+   "publisher": "Tradingpedia",
+   "url": "https://www.tradingpedia.com/2026/12/02/eu-gas-falls-near-e82-50-even-as-crude-extends-rally/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "Goldman backs Elia on grid spending plan, earnings growth and funding visibility",
+   "publisher": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/goldman-backs-elia-on-grid-spending-plan-earnings-growth-and-funding-visibility-5061242",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "Elia veut renforcer le réseau électrique du Pays Vert : 40 km de câbles souterrains et un nouveau poste à Ghislenghien",
+   "publisher": "La DH",
+   "url": "https://dhnet.be/regions/tournai-ath-mouscron/pays-vert/2026/12/02/elia-veut-renforcer-le-reseau-electrique-du-pays-vert-40-km-de-cables-souterrains-et-un-nouveau-poste-a-ghislenghien-Q7ZYLPMA5FCERJVOJQX2NWCFKI",
+   "date": "2026-12-02"
+  }
+ ]
+}
