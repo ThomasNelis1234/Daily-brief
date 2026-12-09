@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-09",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Microsoft asks Congress for power to halt dangerous AI model releases",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Microsoft asks Congress for AI safety law, with legal limits on most dangerous capabilities",
+   "publisher": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/microsoft-asks-congress-ai-safety-law/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Microsoft asks Congress to let the government block dangerous AI models before release",
+   "publisher": "MadRobot",
+   "url": "https://madrobot.blog/2026/12/08/microsoft-brad-smith-ai-safety-law-congress/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "Cohere Launches Transcribe 2 And 450M-parameter Nano Model",
+   "publisher": "Dataconomy",
+   "url": "https://dataconomy.com/2026/12/08/cohere-launches-transcribe-2-and-450m-parameter-nano-model/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "Cohere Transcribe 2 runs close to paid APIs in six EU languages, but covers only nine of the 24",
+   "publisher": "i-scoop",
+   "url": "https://www.i-scoop.eu/cohere-transcribe-2/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S6",
+   "section": "ai",
+   "title": "Everything That Happened in AI Today Tuesday, December 8",
+   "publisher": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Les négociations budgétaires fédérales marquent une pause jusqu'à mercredi",
+   "publisher": "21 News",
+   "url": "https://www.21news.be/les-negociations-budgetaires-federales-marquent-une-pause-jusqua-mercredi/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "La deuxième journée du conclave budgétaire s'achève sans accord",
+   "publisher": "KioskNews (Sudinfo/Belga)",
+   "url": "https://kiosknews.app/article/5f2326e23bcc8857",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "Crise gouvernementale : des élections anticipées en 2027 ? Le PS promet la coalition la plus progressiste possible",
+   "publisher": "La Libre",
+   "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/08/crise-gouvernementale-des-elections-anticipees-en-2027-le-ps-promet-la-coalition-la-plus-progressiste-possible-S25JH2JSGVB6RJYD6DHSOI5UBY/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "European Commission will present three new trade instruments and proposals to modernise its existing tools on 9 December",
+   "publisher": "Agence Europe",
+   "url": "https://agenceurope.eu/en/bulletin/article/13981/31/european-commission-will-present-three-new-trade-instruments-and-proposals-to-modernise-its-existing-tools-on-9-december",
+   "date": "2026-11-13"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Early Edition: December 8, 2026",
+   "publisher": "Just Security",
+   "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "December 8, 2026",
+   "publisher": "FDD",
+   "url": "https://www.fdd.org/overnight-brief/december-8-2026/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "Ukraine Daily — December 8, 2026: Two women killed in Izium, a child hurt as drones hit Poltava",
+   "publisher": "Ukraine Daily (Substack)",
+   "url": "https://thechrissampson.substack.com/p/ukraine-daily-december-8-2026-two",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S14",
+   "section": "politics",
+   "title": "Eisenkot announced he formed a government. What happens now?",
+   "publisher": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "Belgium's power grid experiences unexpected imbalance",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2440340/belgiums-power-grid-experiences-unexpected-imbalance/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "German Gas Storage Hits Record Low as Europe Faces Russian LNG Ban",
+   "publisher": "Discovery Alert",
+   "url": "https://discoveryalert.com/news/european-gas-storage-russian-lng-ban-december-2026/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "Transport, Telecommunications and Energy Council (Energy), 10 December 2026",
+   "publisher": "Council of the European Union",
+   "url": "https://www.consilium.europa.eu/en/meetings/tte/2026/12/10/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "EU Agenda: Week Ahead - 7-12 December 2026",
+   "publisher": "EUbusiness",
+   "url": "https://www.eubusiness.com/politics/eucalendar/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "Elia Group capital increase press release",
+   "publisher": "Elia Group",
+   "url": "https://www.vfb.be/Media/Default/pdf/20261130_capital%20increase%20press%20release_with%20disclaimer_EN.pdf",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "S20",
+   "section": "energy",
+   "title": "Bart De Wever Extends 7-Reactor Engie Deal in Belgium 2026",
+   "publisher": "Brussels Morning",
+   "url": "https://brusselsmorning.com/bart-de-wever-extends-7-reactor-engie-deal-in-belgium-2026/106445/",
+   "date": "2026-11-05"
+  }
+ ]
+}
