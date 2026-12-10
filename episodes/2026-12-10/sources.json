@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-10",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
+   "publisher": "Google Workspace Blog",
+   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Google rolls out Gemini agent globally to Workspace Business plans, adds Claude Opus 5.5",
+   "publisher": "Data Studios",
+   "url": "https://www.datastudios.org/post/google-gemini-agent-global-rollout-workspace-business-minis-claude-opus-5-5",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "AI News Today, December 10: Top Stories",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/ai-news-today",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "Everything That Happened in AI Today Wednesday, December 9",
+   "publisher": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S5",
+   "section": "politics",
+   "title": "Conclave budgétaire: le Premier ministre et les présidents toujours réunis",
+   "publisher": "La DH / Belga",
+   "url": "https://www.dhnet.be/actu/belgique/2026/12/09/conclave-budgetaire-le-premier-ministre-et-les-presidents-toujours-reunis-HIYI6EYY5NCE5IGX56PFBRDIYI/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S6",
+   "section": "politics",
+   "title": "Prime Minister, party leaders return to the negotiating table",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2443313/prime-minister-party-leaders-return-to-the-negotiating-table",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Belgian justice minister's deputy chief of staff fired and charged in corruption probe",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/12/belgian-justice-ministers-deputy-chief-of-staff-fired-and-charged-in-corruption-probe/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "Enquête au SPF Justice - Anders réclame la démission de Verlinden",
+   "publisher": "La DH / Belga",
+   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/enquete-au-spf-justice-anders-reclame-la-demission-de-verlinden-O2P365HD4NCOZODKEAZQPBS7IY/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "Brussels seeks 'kill switch' powers to cut EU reliance on China",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/12/brussels-seeks-kill-switch-powers-to-cut-eu-reliance-on-china/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "EU's kill switch aimed at China may hurt carmakers",
+   "publisher": "Aju Press",
+   "url": "https://www.ajupress.com/view/20261210033706421",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "US House passes stopgap funding bill as government shutdown looms",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+   "publisher": "ABC News / Associated Press",
+   "url": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "Israeli opposition leader Eisenkot faces Knesset vote on Thursday",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S18",
+   "section": "politics",
+   "title": "Réunion, assemblée, conclave : le budget cherche toujours sa voie",
+   "publisher": "RTBF",
+   "url": "https://www.rtbf.be/article/crise-gouvernementale-la-reunion-sur-le-budget-convoquee-par-bart-de-wever-est-terminee-sans-accord-11824466",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "S14",
+   "section": "energy",
+   "title": "Onderhandelingen tussen Belgische staat en Engie over overname kerncentrales dreigen voor derde keer uit te lopen",
+   "publisher": "Business AM",
+   "url": "https://businessam.be/onderhandelingen-tussen-belgische-staat-en-engie-over-overname-kerncentrales-dreigen-voor-derde-keer-uit-te-lopen",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "ENGIE stock: Belgium may extend nuclear talks",
+   "publisher": "ad-hoc-news.de",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/engie-stock-belgium-may-extend-nuclear-talks/70660639",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "EU countries hope to reach a political agreement on network charges without any provisions on taxation",
+   "publisher": "Agence Europe",
+   "url": "https://agenceurope.eu/en/bulletin/article/14000/10/eu-countries-hope-to-reach-a-political-agreement-on-network-charges-without-any-provisions-on-taxation",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "EU gas stocks slide to 60.1% as ministers weigh scrapping the 90% refill rule",
+   "publisher": "Electricity Trading News",
+   "url": "https://electricity.trade/eu-gas-stocks-slide-to-60-1-as-ministers-weigh-scrapping-the-90-refill-rule/",
+   "date": "2026-12-09"
+  }
+ ]
+}
