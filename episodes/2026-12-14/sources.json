@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-14",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Introducing GPT-6.3 Astra",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "OpenAI launches a new flagship model, GPT-6.3 Astra",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour persistent mode",
+   "publisher": "VentureBeat",
+   "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "Fortune: Sam Altman says OpenAI will not reveal Jony Ive hardware device in 2026",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/fortune-sam-altman-says-openai-will-not-reveal-jony-ive-hardware-device-in-2026",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "AI Daily Digest December 14, 2026: OpenAI drops 12 math proofs, Anthropic joins the Nasdaq-100",
+   "publisher": "DEV Community",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S6",
+   "section": "politics",
+   "title": "Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen",
+   "publisher": "NOS",
+   "url": "https://nos.nl/artikel/2643492-belgisch-kabinet-gevallen-over-begroting-waarschijnlijk-nieuwe-verkiezingen",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Koning Filip aanvaardt ontslag regering-De Wever: Wat gebeurt er nu?",
+   "publisher": "Business AM",
+   "url": "https://businessam.be/koning-filip-aanvaardt-ontslag-regering-de-wever-wat-gebeurt-er-nu/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "Belgian government collapses as king accepts prime minister's resignation",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "De regering-De Wever is gevallen, alle politieke reacties",
+   "publisher": "Indegazette",
+   "url": "https://www.indegazette.be/de-regering-de-wever-is-gevallen-alle-politieke-reacties-op-een-begrotingscrisis-van-dertien-miljard-euro-die-belgie-opnieuw-in-onzekerheid-stort/",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "LIVE Magnette ziet \"geen andere optie dan verkiezingen\" terwijl Bouchez denkt aan \"BDW II\"",
+   "publisher": "VRT NWS",
+   "url": "https://vrt.be/vrtnws/nl/liveblog/bouchez-als-je-het-land-wil-ruineren-moet-je-zeker-verkiezing~1796023339820",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Belgium Coalition Crisis: Four Parties Back Revival Talks",
+   "publisher": "Worthy News",
+   "url": "https://www.worthynews.com/119745-belgium-coalition-crisis-government-revival",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "Belgium's De Wever resigns as EU's proposed Ukraine loan faces delay",
+   "publisher": "IntelliNews via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/belgiums-wever-resigns-eus-proposed-153612937.html",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "Trump signs bill that keeps the government open and averts shutdown",
+   "publisher": "PBS NewsHour / AP",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S14",
+   "section": "politics",
+   "title": "Ukraine strikes Russian plant producing Iskander, Kinzhal missile components, General Staff says",
+   "publisher": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S15",
+   "section": "politics",
+   "title": "Ukraine Daily — December 13, 2026: New drone attacks as Zaporizhzhia transport death toll reaches 27",
+   "publisher": "Chris Sampson (Substack)",
+   "url": "https://thechrissampson.substack.com/p/ukraine-daily-december-13-2026-new",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "Belgium, Engie Extend Nuclear Takeover Deadline to June 2027 as Government Falls",
+   "publisher": "Archynewsy",
+   "url": "https://www.archynewsy.com/belgium-engie-extend-nuclear-takeover-deadline-to-june-2027-as-government-falls/",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "Environment Council, 11 December 2026",
+   "publisher": "Council of the European Union",
+   "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "EU ministers fail to agree ETS carbon market reform",
+   "publisher": "Pollar",
+   "url": "https://pollar.news/en/event/eu-carbon-market-talks-stall",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "Europe's Turbulent Week in Power Markets Is a Warning for Winter",
+   "publisher": "Energy Connects (Bloomberg)",
+   "url": "https://www.energyconnects.com/news/utilities/2026/december/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter/",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S20",
+   "section": "energy",
+   "title": "Europe's turbulent power markets are a warning of winter price shocks",
+   "publisher": "Business Standard (Bloomberg)",
+   "url": "https://www.business-standard.com/world-news/europe-s-turbulent-power-markets-are-a-warning-of-winter-price-shocks-126121300402_1.html",
+   "date": "2026-12-13"
+  }
+ ]
+}
