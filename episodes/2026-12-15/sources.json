@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-15",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Google's new Gemini agent takes on Muse and Instinct",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+   "publisher": "LangChain",
+   "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "LangChain cut Robin agent cost 42% with routing",
+   "publisher": "StartupHub.ai",
+   "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/langchain-cut-robin-agent-cost-42-with-routing",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "Cloudflare Form 8-K, Exhibit 99.1: seven-year agreement with a leading U.S.-based AI company",
+   "publisher": "Cloudflare / SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S5",
+   "section": "politics",
+   "title": "Oppositie eist opheldering van premier in de Kamer",
+   "publisher": "Bruzz",
+   "url": "https://www.bruzz.be/actua/politiek/oppositie-eist-opheldering-van-premier-de-kamer-2026-12-14",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S6",
+   "section": "politics",
+   "title": "Na val regering: Rousseau blaast warm en koud over doorstart regering-De Wever",
+   "publisher": "Bruzz",
+   "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "'Very clear guarantees' needed to relaunch Belgian government, say Flemish socialists",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2449151/very-clear-guarantees-needed-to-relaunch-belgian-government-say-flemish-socialists-tbtb",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "Belgian government collapses over budget deadlock, yet coalition partners eye immediate relaunch",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "De Wever convoqué à la Chambre, Bouchez déplore l'attitude de certains (live)",
+   "publisher": "La Libre Belgique",
+   "url": "https://lalibre.be/belgique/politique-belge/2026/12/14/direct-le-comportement-de-bart-de-wever-pointe-du-doigt-par-conner-rousseau-tu-vas-refuser-ce-que-je-vais-mettre-sur-la-table-QFGPXY7GRFDAPBWDFWXJLJFWIM",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "Kallas secures the 22nd package of sanctions",
+   "publisher": "Eunews",
+   "url": "https://www.eunews.it/en/2026/12/14/kallas-secures-the-22nd-package-of-sanctions-moscow-is-trying-to-divide-us-but-europe-remains-united-in-support-of-kyiv/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "EU leaders to reaffirm support for Ukraine, agree on tougher pressure on Russia at Dec 16 summit",
+   "publisher": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-polytics/4195235-eu-leaders-to-reaffirm-support-for-ukraine-agree-on-tougher-pressure-on-russia-at-dec-16-summit.html",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "EU leaders to hold short summit on 16 December with Ukraine as sole agenda item",
+   "publisher": "European Pravda",
+   "url": "https://www.eurointegration.com.ua/eng/news/2026/12/14/7252105",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
+   "publisher": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S14",
+   "section": "politics",
+   "title": "Trump at G20: Russia, Ukraine Agreed to Complete Ceasefire",
+   "publisher": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/92950",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "Belgium sets date for relaunch of 700MW offshore wind tender",
+   "publisher": "Splash247",
+   "url": "https://splash247.com/belgium-sets-date-for-relaunch-of-700mw-offshore-wind-tender/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "Engie cède 30% de Storengy France à Caisse des Dépôts",
+   "publisher": "Reuters via Boursorama",
+   "url": "https://boursorama.com/bourse/actualites/engie-cede-30-de-storengy-france-a-caisse-des-depots-91422dd0e1ce1683018bd6a5987582bf",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "Germany's gas stores sink to record low after windless week, but European prices fall",
+   "publisher": "IntelliNews",
+   "url": "https://www.intellinews.com/germanys-gas-stores-sink-to-record-low-after-windless-week-but-european-prices-fall-intellinews-lambda/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "Nuclear agreement still pending as Belgian government collapses",
+   "publisher": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S18",
+   "section": "term",
+   "title": "Belgium relaunches offshore wind tender for Princess Elisabeth zone on December 21",
+   "publisher": "IndexBox",
+   "url": "https://www.indexbox.io/blog/belgium-relaunches-offshore-wind-tender-for-princess-elisabeth-zone-on-december-21/",
+   "date": "2026-12-10"
+  }
+ ]
+}
