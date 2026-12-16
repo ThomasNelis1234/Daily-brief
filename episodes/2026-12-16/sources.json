@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-16",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Meet Skydive",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Meet Skydive",
+   "publisher": "TLDR",
+   "url": "https://tldr.tech/story/83c32e6f-2c5b-4a92-a24e-07dc07708fcc",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Everything That Happened in AI Today Tuesday, December 15",
+   "publisher": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "AI News Today, December 15: Top Stories",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/ai-news-today",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S5",
+   "section": "politics",
+   "title": "De Wever komt dinsdag niet naar de Kamer",
+   "publisher": "BRUZZ",
+   "url": "https://www.bruzz.be/actua/politiek/de-wever-komt-dinsdag-niet-naar-de-kamer-2026-12-15",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S6",
+   "section": "politics",
+   "title": "PVDA wil via alternatieve meerderheid in de Kamer vermogensbelasting invoeren na val regering-De Wever",
+   "publisher": "Business AM",
+   "url": "https://businessam.be/pvda-wil-via-alternatieve-meerderheid-in-de-kamer-vermogensbelasting-invoeren-na-val-regering-de-wever",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Devra-t-on retourner aux urnes après la démission de Bart De Wever ?",
+   "publisher": "RTBF",
+   "url": "https://www.rtbf.be/article/devra-t-on-retourner-aux-urnes-apres-la-demission-de-bart-de-wever-11829857",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council",
+   "publisher": "Council of the European Union",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+   "publisher": "ThePrint (Reuters)",
+   "url": "https://theprint.in/world/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/3127739/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Trump dines privately with Xi in Doral as G20 closes, with no tariff truce extension or AI agreement announced",
+   "publisher": "US News America",
+   "url": "https://usnewsamerica.com/trump-dines-privately-with-xi-in-doral-as-g20-closes-with-no-tariff-truce-extension-or-ai-agreement-announced/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "Large Russia-Ukraine prisoner swap set for Tuesday and Wednesday, Belarus says",
+   "publisher": "Euronews",
+   "url": "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+   "publisher": "ABC News (AP)",
+   "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S14",
+   "section": "energy",
+   "title": "N-VA, MR, cd&v en Les Engagés willen onderhandelingen met Engie over overname kerncentales afronden",
+   "publisher": "Business AM",
+   "url": "https://businessam.be/n-va-mr-cdv-en-les-engages-willen-onderhandelingen-met-engie-over-overname-kerncentales-afronden",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "Qatar cuts India's 2027 LNG by a third as European gas price dips below €70",
+   "publisher": "IntelliNews",
+   "url": "https://www.intellinews.com/qatar-cuts-indias-2027-lng-by-a-third-as-european-gas-price-dips-below-e70/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "European Gas Prices Drop Below 70 Euros Amid Record US LNG Shipments",
+   "publisher": "FinScans",
+   "url": "https://finscans.com/news/2026/12/15/european-gas-prices-drop-below-70-euros-amid-record-us-lng",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "EU Reaches Provisional Deals on European Power Grid Rules",
+   "publisher": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/12/15/eu-provisional-deals-european-grids-package",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "EU ministers set to reject Brussels' role in electricity taxes and grid fees",
+   "publisher": "Mezha",
+   "url": "https://mezha.net/eng/news/mezha-f5fae30d38a5f4a38c4c0cee_eu_ministers_set",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "Elia's Princess Elisabeth Island Module Moves Toward Offshore Deployment",
+   "publisher": "Environment Coastal & Offshore",
+   "url": "https://ecomagazine.com/news/industry/elias-princess-elisabeth-island-module-moves-toward-offshore-deployment",
+   "date": "2026-12-09"
+  }
+ ]
+}
