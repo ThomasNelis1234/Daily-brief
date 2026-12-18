@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-18",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Google is tightening the rules on third-party AI agents connecting to Gmail and Drive",
+   "publisher": "TechRadar",
+   "url": "https://www.techradar.com/pro/google-is-tightening-the-rules-on-third-party-ai-agents-connecting-to-gmail-and-drive-heres-what-you-need-to-know",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Google forces outside AI agents onto its Workspace servers from February 1",
+   "publisher": "PPC Land",
+   "url": "https://ppc.land/google-forces-outside-ai-agents-onto-its-workspace-servers-from-february-1/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Google's Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+   "publisher": "The New Stack",
+   "url": "https://thenewstack.io/gemini-live-duplex-voice/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "Gemini Live Duplex 1 - Model Card",
+   "publisher": "Google DeepMind",
+   "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "OpenAI $20B Raise Stalls at $1.25T as Anthropic Stock Climbs",
+   "publisher": "AI Weekly (citing Fortune)",
+   "url": "https://aiweekly.co/alerts/openai-20b-raise-stalls-at-125t-as-anthropic-stock-climbs",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S6",
+   "section": "politics",
+   "title": "Belgium takes first steps towards snap vote amid government deadlock",
+   "publisher": "Euronews",
+   "url": "https://www.euronews.com/2026/12/17/belgium-takes-first-steps-towards-snap-vote-amid-government-deadlock",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Belgium's De Wever raises prospect of early election after coalition collapse",
+   "publisher": "TRT World (Reuters)",
+   "url": "https://www.trtworld.com/article/86a08393c113",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "EU and India strengthen cooperation on climate action and reach agreement on CBAM",
+   "publisher": "Agence Europe",
+   "url": "https://agenceurope.eu/en/bulletin/article/14006/24/eu-and-india-strengthen-cooperation-on-climate-action-and-reach-agreement-on-cbam",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "European Parliament plenary in Strasbourg, 14-17 December 2026: agenda and vote results",
+   "publisher": "EP Votes",
+   "url": "https://epvotes.com/week/2026-W51",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "Holiday Ceasefire to Cover Black Sea if Ukraine Refrains From Strikes, Peskov Says",
+   "publisher": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/93269",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
+   "publisher": "CBS News",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S12",
+   "section": "energy",
+   "title": "Belgian Parliament pushes for nuclear takeover deal with Engie despite government collapse",
+   "publisher": "News Minimalist (citing Sudinfo)",
+   "url": "https://www.newsminimalist.com/articles/belgian-parliament-pushes-for-nuclear-takeover-deal-with-engie-despite-government-collapse-d3a2dee3",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S13",
+   "section": "energy",
+   "title": "Belgian committee backs nuclear talks with Engie despite caretaker government limits",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2452793/parliament-authorises-belgiums-caretaker-government-to-complete-renationalisation-of-nuclear-power",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "S14",
+   "section": "energy",
+   "title": "Belgian government collapse derails nuclear deal",
+   "publisher": "Montel News",
+   "url": "https://www.montelnews.com/news/belgian-government-collapse-derails-nuclear-deal/3528077",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
+   "publisher": "OilPrice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "European Power Prices Nearly Triple as EU Gas Storage Falls Below 58%",
+   "publisher": "Poland Insight",
+   "url": "https://polandinsight.com/europe-power-prices-gas-storage-26851/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "BEO powers up with EUR44M to cut Europe's industrial electricity costs",
+   "publisher": "Tech.eu",
+   "url": "https://tech.eu/2026/12/16/beo-powers-up-with-eur44m-to-cut-europes-industrial-electricity-costs/",
+   "date": "2026-12-16"
+  }
+ ]
+}
