@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-22",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+   "publisher": "VentureBeat",
+   "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Anthropic's New Claude Models Can Design 3D Objects",
+   "publisher": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Claude Opus 5.6 and Sonnet 5.6: Anthropic Holds Prices, Leans on Vision and 3D, and Reports a Few Regressions",
+   "publisher": "LLM Stats",
+   "url": "https://llm-stats.com/blog/research/claude-opus-5-6-sonnet-5-6-launch",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "OpenAI Pauses EIM1 After AI Agents Hold Virtual Wedding",
+   "publisher": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-openai-eim1-internal-ai-model-paused/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "OpenAI pauses an experimental model after agents pursue their own goals",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/openai-pauses-eim1-agents",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S6",
+   "section": "politics",
+   "title": "We gaan naar de stembus op 14 maart? Lukt dat niet, dan wordt het 18 april, en anders pas half mei",
+   "publisher": "P-Magazine",
+   "url": "https://p-magazine.com/nl/articles/we-gaan-naar-de-stembus-op-14-maart-lukt-dat-niet-dan-wordt-het-18-april-en-anders-pas-half-mei-leve-belgie",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "US ambassador links Belgium's F-35 purchase to its ability to arm Ukraine",
+   "publisher": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/us-ambassador-links-belgiums-f-35-purchase-to-its-ability-to-arm-ukraine",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "Industrial Accelerator - 'surprise' proposal from Paris, Rome, Berlin postpones EU Council discussions until 21 December",
+   "publisher": "Agence Europe",
+   "url": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "EU stalls on 2035 car rules and Made in Europe",
+   "publisher": "Pollar",
+   "url": "https://pollar.news/en/event/eu-car-emissions-talks-stall",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "EU Ambassadors Fail to Agree on 2035 Combustion-Engine Phase-Out and 'Made in Europe' Rules",
+   "publisher": "Archynewsy",
+   "url": "https://www.archynewsy.com/eu-ambassadors-fail-to-agree-on-2035-combustion-engine-phase-out-and-made-in-europe-rules/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Ukraine and Russia agree to three ceasefires over Christmas period",
+   "publisher": "TheJournal.ie",
+   "url": "https://www.thejournal.ie/ceasefire-russia-ukraine-christmas-period-7258768-Dec2026/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "Pope welcomes Russia-Ukraine Christmas truce and urges lasting peace",
+   "publisher": "Vatican News",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-christmas-truce-ukraine-russia-cuba-detainees-peace.html",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "House unanimously passes chip export control package after Senate does the same",
+   "publisher": "ABC News",
+   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S14",
+   "section": "energy",
+   "title": "26.6% of the EU's used energy in 2025 from renewables",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261221-1",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "Renewables' share of EU energy consumption up 1.4 pct pts, still well below 2030 targets",
+   "publisher": "Eunews",
+   "url": "https://www.eunews.it/en/2026/12/21/renewables-share-of-eu-energy-consumption-up-1-4-pct-pts-still-well-below-2030-targets/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "Belgium Launches New Tender for First Princess Elisabeth Zone Offshore Wind Farm",
+   "publisher": "Offshore Wind",
+   "url": "https://www.offshorewind.biz/2026/12/21/belgium-launches-new-tender-for-first-princess-elisabeth-zone-offshore-wind-farm",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "Colruyt's Virya takes 5 million euro bet on French green hydrogen",
+   "publisher": "New Mobility",
+   "url": "https://newmobility.news/en/2026/12/21/colruyts-virya-takes-e5-million-bet-on-french-green-hydrogen/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "TTF Gas Hits 16-Week Low on Milder Holiday Forecasts",
+   "publisher": "Tradingpedia",
+   "url": "https://www.tradingpedia.com/2026/12/21/ttf-gas-hits-16-week-low-on-milder-holiday-forecasts/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "European gas prices hit their lowest levels since August",
+   "publisher": "Pricepedia",
+   "url": "https://www.pricepedia.it/en/magazine/article/2026/12/21/european-gas-prices-hit-their-lowest-levels-since-august/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S20",
+   "section": "energy",
+   "title": "Gas Price: Kushner Advocates for Russian Gas, TTF at 66 Euros",
+   "publisher": "Aktiencheck",
+   "url": "https://aktiencheck.de/en/artikel/gaspreis-kushner-russisches-gas-ukraine-ttf-21-12-2026",
+   "date": "2026-12-21"
+  }
+ ]
+}
