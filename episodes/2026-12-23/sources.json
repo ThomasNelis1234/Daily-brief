@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-23",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "OpenAI Mandates Approved Safety Case for Every Inference Job",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/openai-mandates-approved-safety-case-for-every-inference-job",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Control Room",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/blog/control-room",
+   "date": ""
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Towards safety cases for frontier AI training",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/index/towards-safety-cases-for-frontier-AI-training",
+   "date": "2026-09-28"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "AI & Tech News Digest — December 22, 2026",
+   "publisher": "Bitdoze",
+   "url": "https://www.bitdoze.com/news/2026-12-22/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "Google Antigravity app ships on Android and iOS, skips EEA, UK",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/google-antigravity-app-ships-on-android-and-ios-skips-eea-uk",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S6",
+   "section": "ai",
+   "title": "AI news for Tuesday, December 22, 2026",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/ai-news-today/edition/2026-12-22",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Na MR verzet ook PS zich tegen plannen van De Wever voor grondwetsherziening en staatshervorming",
+   "publisher": "Business AM",
+   "url": "https://businessam.be/na-mr-verzet-ook-ps-zich-tegen-plannen-van-de-wever-voor-grondwetsherziening-en-staatshervorming",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "Government experts meet on Monday to explore early elections",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "MR's Bouchez still believes in a budget compromise",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2455689/mrs-bouchez-still-believes-in-a-budget-compromise",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "Kremlin unaware of Ukraine's request to extend holiday ceasefire",
+   "publisher": "TASS",
+   "url": "https://tass.com/politics/2238855",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Macron Calls for Continuous Dec. 23-Jan. 8 Ukraine Truce Including Black Sea",
+   "publisher": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/93481",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "The Kremlin has promised to extend the Christmas truce to the Black Sea",
+   "publisher": "Intent",
+   "url": "https://intent.press/en/news/war/2026/the-kremlin-has-promised-to-extend-the-christmas-truce-to-the-black-sea/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "EU security and Ukraine's accession to top Lithuania's 2027 presidency agenda",
+   "publisher": "LRT",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "S14",
+   "section": "politics",
+   "title": "China warns the US over threats to Cuba. What can it do?",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S15",
+   "section": "politics",
+   "title": "Trump leaves open whether he'll sign AI chip export control bill",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S16",
+   "section": "politics",
+   "title": "Overnight Brief: December 22, 2026",
+   "publisher": "Foundation for Defense of Democracies",
+   "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "Vlaamse taxshift van 25 euro verdampt nog voor hij is ingevoerd, voordeel opgegeten door hogere nettarieven",
+   "publisher": "Solar Magazine",
+   "url": "https://solarmagazine.nl/nieuws-zonne-energie/i45617/vlaamse-taxshift-van-25-euro-verdampt-nog-voor-hij-is-ingevoerd-voordeel-opgegeten-door-hogere-nettarieven",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "Belgique: les prix des contrats fixes stagnent en décembre 2026",
+   "publisher": "Test Achats",
+   "url": "https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/news/tarifs-energie-decembre",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
+   "publisher": "Oilprice.com via Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/european-gas-prices-near-four-110000390.html",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S20",
+   "section": "energy",
+   "title": "ETI Gas & LNG Price Note, 22 December 2026",
+   "publisher": "Energy Transit Intelligence",
+   "url": "https://etint.substack.com/p/eti-gas-and-lng-price-note-22-december",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S21",
+   "section": "energy",
+   "title": "EIB lends Ellevio €195 million to expand Stockholm's electricity grid",
+   "publisher": "EuropaWire",
+   "url": "https://news.europawire.eu/eib-lends-ellevio-e195-million-to-expand-stockholms-electricity-grid/2026/12/22/19/13/04/196525/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S22",
+   "section": "energy",
+   "title": "'One of the world's first floating data centres' will operate off Norway in 2027",
+   "publisher": "Euronews via Yahoo Finance",
+   "url": "https://uk.finance.yahoo.com/news/one-worlds-first-floating-data-150855528.html",
+   "date": "2026-12-22"
+  }
+ ]
+}
