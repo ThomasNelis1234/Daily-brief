@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-24",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "OpenAI puts GPT-6.3 Astra inside ChatGPT for Financial Services",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/openai-puts-gpt-63-astra-inside-chatgpt-for-financial-services",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "AI News - Dec 23, 2026 - AI Trust, Security, and Enterprise Expansion",
+   "publisher": "Rio Rundown",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-23-2026-ai-trust-security",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Anthropic OSS Scanner Sends 85,077 Vulnerability Reports Across 594 Projects, Maintainers Patch 21,337",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "Mistral unveils Discovery team, touts $1 IMO run vs Claude's $51",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/mistral-unveils-discovery-team-touts-1-imo-run-vs-claudes-51",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "AI News December 23, 2026",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/ai-news-today/edition/2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S6",
+   "section": "politics",
+   "title": "Francophone parties reject De Wever's path to Belgian elections",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2460534/francophone-parties-reject-de-wevers-path-to-belgian-elections",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Belgium in Brief: Utterly absurd",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2461910/belgium-in-brief-utterly-absurd",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "Tom Van Grieken weet het nu al zeker: Dit zal er gebeuren na de verkiezingen",
+   "publisher": "Mancho",
+   "url": "https://mancho.be/2026/12/23/tom-van-grieken-weet-het-nu-al-zeker-dit-zal-er-gebeuren-na-de-verkiezingen",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "European Union and the Netherlands push back on new U.S. chip restrictions",
+   "publisher": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "EU expresses regret over U.S. MATCH Act on semiconductor export controls",
+   "publisher": "EUalive",
+   "url": "https://eualive.net/eu-expresses-regret-over-u-s-match-act-on-semiconductor-export-controls/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Russia Pounds Kyiv With Ballistic Missiles Ahead of Christmas Truce",
+   "publisher": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/93713",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "publisher": "ABC News",
+   "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S13",
+   "section": "energy",
+   "title": "Surge in solar output helps Belgium deal with jump in electricity demand",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2462427/surge-in-solar-output-helps-belgium-deal-with-jump-in-electricity-demand",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S14",
+   "section": "energy",
+   "title": "Belgium sets record for electricity imports in 2026 as nuclear output drops",
+   "publisher": "News Minimalist",
+   "url": "https://www.newsminimalist.com/articles/belgium-sets-record-for-electricity-imports-in-2026-as-nuclear-output-drops-db3c085d",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "Engie, Belgium Extend Letter of Intent on Potential Nuclear Asset Acquisition",
+   "publisher": "MarketScreener (MT Newswires)",
+   "url": "https://www.marketscreener.com/news/engie-belgium-extend-letter-of-intent-on-potential-nuclear-asset-acquisition-ce7850d9df8cf723",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "Fluvius realiseert eerste flexibele aansluitingen",
+   "publisher": "Energienieuws",
+   "url": "https://www.energienieuws.info/2026/12/fluvius-realiseert-eerste-flexibele.html",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "ETI Gas & LNG Price Note, 23 December 2026",
+   "publisher": "Energy Transit Intelligence",
+   "url": "https://etint.substack.com/p/eti-gas-and-lng-price-note-23-december",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "European Gas Prices Rally Above 71/MWh After LNG Tanker Attacks Near Hormuz",
+   "publisher": "FinScans",
+   "url": "https://finscans.com/news/2026/12/23/european-gas-prices-rally-above-71mwh-after-lng-tanker",
+   "date": "2026-12-23"
+  }
+ ]
+}
