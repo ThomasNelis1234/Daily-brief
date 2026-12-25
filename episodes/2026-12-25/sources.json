@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-25",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "publisher": "Cloudflare",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Cloudflare reports 3,000% rise in incident calls from AI-driven attacks",
+   "publisher": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/cloudflare-reports-3000-rise-in-incident-calls-from-ai-drive-bd5fde11",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Ivanti suspends ITSM cloud environments after AI-powered cyberattack",
+   "publisher": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "Ivanti takes ITSM cloud offline after ARTEX AI attack (Storm-3429)",
+   "publisher": "CyberScoop",
+   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "Ivanti pulls its helpdesk cloud offline after an AI-driven ARTEX attack",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S6",
+   "section": "ai",
+   "title": "The Daily, Thursday 24 December 2026, the day in AI",
+   "publisher": "AI.info",
+   "url": "https://ai.info/daily/2026-12-24",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S7",
+   "section": "ai",
+   "title": "AI News - Dec 24, 2026 - AI Security and Agent Behavior",
+   "publisher": "Rio Rundown",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "Koning haalt uit naar 'partijbelangen, persoonlijke conflicten en misplaatste uitlatingen' (Bruzz)",
+   "publisher": "Bruzz via Kiosk News",
+   "url": "https://kiosknews.app/article/f7005d20f7f3d18d",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "Ongezien: Koning Filip haalt keihard uit in kersttoespraak",
+   "publisher": "Mancho",
+   "url": "https://mancho.be/2026/12/24/koning-filip-kersttoespraak-2026-begroting/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "King Philippe rebukes parties in Christmas speech",
+   "publisher": "Pollar",
+   "url": "https://pollar.news/en/event/belgium-king-rebukes-coalition-parties",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Coulisses : la crise politique a chamboulé le discours de Noël du Roi",
+   "publisher": "La Libre",
+   "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/21/la-crise-a-chamboule-le-discours-de-noel-du-roi-TNGWLC2ZKVBPDOLYMSZOKJBWHA/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "Trump calls unanimous chip export bill a trade war risk, with veto decision due by January 1",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "ASML wants to keep servicing its China machines under the MATCH Act",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/asml-lobby-match-act-servicing-machines-china",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S14",
+   "section": "politics",
+   "title": "A US-brokered Christmas truce begins between Russia and Ukraine",
+   "publisher": "Associated Press via News4Jax",
+   "url": "https://www.news4jax.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S15",
+   "section": "politics",
+   "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+   "publisher": "Associated Press via PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "Surge in solar output helps Belgium deal with jump in electricity demand",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2462427/surge-in-solar-output-helps-belgium-deal-with-jump-in-electricity-demand",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "EVs and heat waves push Belgian electricity demand to five-year high",
+   "publisher": "New Mobility",
+   "url": "https://newmobility.news/en/2026/12/24/evs-and-heat-waves-push-belgian-electricity-demand-to-five-year-high/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "The European Commission launches a consultation on the revision of the delegated regulation on hydrogen",
+   "publisher": "Eunews",
+   "url": "https://www.eunews.it/en/2026/12/23/the-european-commission-launches-a-consultation-on-the-revision-of-the-delegated-regulation-on-hydrogen/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "ETI Gas & LNG Price Note, 23 December 2026",
+   "publisher": "Energy Transit Intelligence",
+   "url": "https://etint.substack.com/p/eti-gas-and-lng-price-note-23-december",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S20",
+   "section": "energy",
+   "title": "LNG cargoes push Dutch gas down 8.4% as EU storage hits December low",
+   "publisher": "Serbia Energy",
+   "url": "https://serbia-energy.eu/lng-cargoes-push-dutch-gas-down-8-4-as-eu-storage-hits-december-low/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "S21",
+   "section": "energy",
+   "title": "This 'new kind of power company' raises EUR 44 million to cut Europe's industrial power bills",
+   "publisher": "EU-Startups",
+   "url": "https://www.eu-startups.com/2026/12/this-new-kind-of-power-company-raises-e44-million-to-cut-europes-industrial-power-bills/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "S22",
+   "section": "energy",
+   "title": "Munich-based enmacc secures EUR 75 million to accelerate the digitalisation of Europe's energy trading markets",
+   "publisher": "EU-Startups",
+   "url": "https://www.eu-startups.com/2026/12/munich-based-enmacc-secures-e75-million-to-accelerate-the-digitalisation-of-europes-energy-trading-markets/",
+   "date": "2026-12-18"
+  }
+ ]
+}
