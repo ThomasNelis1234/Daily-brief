@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-29",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "AWS details its Codex-powered OpenAI agents, free during preview",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "AWS will run OpenAI's Codex harness for you, on Bedrock",
+   "publisher": "The Agent Log",
+   "url": "https://theagentlog.com/updates/2026-12-28-bedrock-managed-agents/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "OpenAI claims full Birch and Swinnerton-Dyer proof, leading term included",
+   "publisher": "MLQ.ai",
+   "url": "https://mlq.ai/news/openai-claims-full-birch-and-swinnerton-dyer-proof-leading-term-included/",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "OpenAI Claims a Proof of the Strong Birch and Swinnerton-Dyer Conjecture",
+   "publisher": "Particle News",
+   "url": "https://particle.news/story/openai-claims-a-proof-of-the-strong-birch-and-swinnerton-dyer-conjecture",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S6",
+   "section": "ai",
+   "title": "China AI Law Heads to Lawmakers: Generative AI Penalties Still Lean on Other Statutes",
+   "publisher": "TechTimes",
+   "url": "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "S7",
+   "section": "ai",
+   "title": "China Puts a Draft Artificial Intelligence Law on the NPC Standing Committee Agenda for December 28-31",
+   "publisher": "ExplainX",
+   "url": "https://explainx.ai/blog/china-npc-standing-committee-draft-artificial-intelligence-law-december-28-31-state-council-december-2026",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "N-VA-voorzitter waarschuwt over sociale uitgaven en de begroting",
+   "publisher": "Mancho",
+   "url": "https://mancho.be/2026/12/28/valerie-van-peel-begroting-sociale-uitgaven-2029",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "Belgium Political Crisis Deepens After Government Collapse",
+   "publisher": "Brussels Morning",
+   "url": "https://brusselsmorning.com/belgium-political-crisis-2026/107703/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "Buying new F-35s deemed inappropriate for caretaker government",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/2460106/buying-new-f-35s-is-inappropriate-for-caretaker-government",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Why did Trump strike Cuba now?",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "Trump News Today, December 28, 2026: U.S. Strikes Cuba, Havana Cuts Ties and a New Veterans Law",
+   "publisher": "Around Prague",
+   "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-28-2026-u-s-strikes-cuba-havana-cuts-ties-and-a-new",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "World reacts to US military attack on Cuba",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S14",
+   "section": "politics",
+   "title": "Kallas announces Cuba statement backed by 26 EU states, urging restraint after US strikes",
+   "publisher": "Cyprus Inform",
+   "url": "https://www.kiprinform.com/en/news/kallas-announces-cuba-statement-backed-by-26-eu-states-urging-restraint-after-us-strikes/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S15",
+   "section": "politics",
+   "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
+   "publisher": "ABC News (Associated Press)",
+   "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S16",
+   "section": "politics",
+   "title": "Ukraine War News Today - December 28, 2026",
+   "publisher": "Kyiv Post",
+   "url": "https://www.kyivpost.com/thread/94070",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "Wat verandert er op 1 januari 2027 aan je energiefactuur?",
+   "publisher": "June Energy",
+   "url": "https://www.june.energy/nl/blog/wat-verandert-er-op-1-januari-2027-aan-je-energiefactuur",
+   "date": "2026-10-29"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "Nettarieven 2027: stroom duurder, gas iets goedkoper",
+   "publisher": "June Energy",
+   "url": "https://www.june.energy/nl/blog/nettarieven-2027-vlaanderen-stroom-gas",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "Leefmilieu, energie en klimaat in 2027",
+   "publisher": "UNIZO",
+   "url": "https://www.unizo.be/berichten/nieuws/leefmilieu-energie-en-klimaat-2027",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S20",
+   "section": "energy",
+   "title": "European gas prices rise above 66 euros as colder weather approaches",
+   "publisher": "Matrix News (ANSA)",
+   "url": "https://web.matrixnews.in/news/lrjuzquhpf5pu/european-gas-prices-rise-above-66-as-colder-weather-approaches",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S21",
+   "section": "energy",
+   "title": "EU household gas prices could rise further in 2027",
+   "publisher": "IEEFA",
+   "url": "https://ieefa.org/resources/eu-household-gas-prices-could-rise-further-2027",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "S22",
+   "section": "energy",
+   "title": "Nutsregulator wil duidelijker prioriteringskader voordat Vlaanderen voorrangsregels voor netaansluitingen invoert",
+   "publisher": "Solar Magazine",
+   "url": "https://solarmagazine.nl/nieuws-zonne-energie/i45628/nutsregulator-wil-duidelijker-prioriteringskader-voordat-vlaanderen-voorrangsregels-voor-netaansluitingen-invoert",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "S23",
+   "section": "energy",
+   "title": "Energienieuws België",
+   "publisher": "Selectra",
+   "url": "https://selectra.be/nl/energie/nieuws",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S24",
+   "section": "energy",
+   "title": "CATL Partners With France's Entech on Sodium-Ion Storage",
+   "publisher": "Tesla News Wire",
+   "url": "https://teslanewswire.com/articles/catl-partners-france-entech-tener-sodium-ion-energy-storage-europe-dec-2026",
+   "date": "2026-12-28"
+  }
+ ]
+}
