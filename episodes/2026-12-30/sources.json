@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-30",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "publisher": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+   "publisher": "VentureBeat",
+   "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "publisher": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+   "publisher": "Engadget",
+   "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "Trump says he won't sign chips export control bill but it can become law without him",
+   "publisher": "Associated Press via The Washington Times",
+   "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "S6",
+   "section": "politics",
+   "title": "Premier De Wever doet nieuw voorstel om Vooruit toch weer aan boord te krijgen",
+   "publisher": "Bruzz",
+   "url": "https://www.bruzz.be/actua/politiek/premier-de-wever-doet-nieuw-voorstel-om-vooruit-toch-weer-aan-boord-te-krijgen-2026-12-29",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Le récap du 29 décembre : Vooruit refuse la proposition de Bart De Wever",
+   "publisher": "RTBF",
+   "url": "https://rtbf.be/article/le-recap-du-29-decembre-vooruit-refuse-la-proposition-de-bart-de-wever-le-conseil-de-securite-de-l-onu-se-reunit-en-urgence-et-le-poste-de-premier-ministre-ouvert-a-alberto-nunez-feijoo-en-espagne-11835684",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "De Wever Reportedly Explored Secret Government Revival Over Holidays",
+   "publisher": "Archynewsy",
+   "url": "https://www.archynewsy.com/wever-reportedly-explored-secret-government-revival-holidays/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "Europe Intelligence Brief for Tuesday, December 29, 2026",
+   "publisher": "The Rio Times",
+   "url": "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-december-29-2026/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "The latest on U.S. strikes on Cuba",
+   "publisher": "PBS NewsHour / Associated Press",
+   "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Cuba live updates",
+   "publisher": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "1,400 POWs Home for New Year: Trump Announces Ukraine-Russia Swap, Dec. 31 Truce Start",
+   "publisher": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/94185",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "Russia-Ukraine to swap 700 prisoners each on Dec 30-31, Zelensky warns of new strike",
+   "publisher": "h.ua",
+   "url": "https://en.h.ua/2026/12/29/russia-ukraine-prisoner-exchange-700-december-30-31",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S14",
+   "section": "energy",
+   "title": "US Plans $45 Billion in LNG Sales to Europe Over Next 13 Years, FT Says",
+   "publisher": "EnergyNow (Reuters)",
+   "url": "https://energynow.com/2026/12/us-plans-45-billion-in-lng-sales-to-europe-over-next-13-years-ft-says",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "US envoy asks Chevron, Exxon, ConocoPhillips for single bid on Russian-held $1B LNG contract in Europe",
+   "publisher": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/us-eyes-45b-lng-sales-europe-russian-ban/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "As EU's Russian Gas Ban Counts Down, US Pitches $45 Billion in LNG Sales Over 13 Years and Bids for Zeebrugge Terminal",
+   "publisher": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/31e2b559-8d3c-4dc4-87e9-f1f8c1d4e926",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "Europe's Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+   "publisher": "OilPrice.com",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "Europe Cuts Off Russian LNG in New Year: The Butterfly Effect of a Gas Divorce",
+   "publisher": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/29/europe-cuts-off-russian-lng-in-new-year-the-butterfly",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "TTF natural gas (exchange), Amsterdam (ICE Endex)",
+   "publisher": "Agroprices.gr",
+   "url": "https://agroprices.gr/en/price/iceendex-ttf",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S20",
+   "section": "energy",
+   "title": "Belgium's nuclear future to be decided by June 2027",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2448135/belgiums-nuclear-future-to-be-decided-by-june-2027/",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S21",
+   "section": "energy",
+   "title": "Engie's €8.6 billion nuclear handoff slides to June 30, 2027, as Belgium's government falls",
+   "publisher": "The Inference",
+   "url": "https://theinference.org/article/engie-s-8-6-billion-nuclear-handoff-slides-to-june-30-2027-as-belgium-s-government-falls",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "S22",
+   "section": "energy",
+   "title": "EVs and heat waves push Belgian electricity demand to five-year high",
+   "publisher": "Newmobility.news (Belga)",
+   "url": "https://newmobility.news/en/2026/12/24/evs-and-heat-waves-push-belgian-electricity-demand-to-five-year-high/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S23",
+   "section": "politics",
+   "title": "Voor Vooruit kan doorstart federale regering alleen bij 'heel duidelijke garanties'",
+   "publisher": "Bruzz",
+   "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14",
+   "date": "2026-12-14"
+  }
+ ]
+}
