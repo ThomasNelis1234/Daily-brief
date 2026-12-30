@@ -1,4 +1,11 @@
 {
+  "2026-12-30": {
+    "published_at": "2026-12-30T05:14:29+01:00",
+    "writer": "claude",
+    "script_sha": "b6bde77576215d1721d8e2fe1c76b1acad5df1effa94d0e59768cd254b90f026",
+    "duration_s": 817,
+    "bytes": 4903056
+  },
   "2026-12-29": {
     "published_at": "2026-12-29T05:18:37+01:00",
     "writer": "claude",
