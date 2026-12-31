@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-31",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "AI news today, 30 December 2026: Oracle borrows up to $16bn for OpenAI chips",
+   "publisher": "AI Affairs",
+   "url": "https://www.aiaffairs.com/audio/2026-12-30/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Why Broadcom Is Stepping In as Lenders Tighten the Leash on OpenAI",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Broadcom agrees to backstop most funding for OpenAI's custom AI chip rollout",
+   "publisher": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/broadcom-backstops-openai-jalapeno-chip-funding",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "AIWU Midweek Top 5 in AI, December 30, 2026",
+   "publisher": "Bad, Good, Better (Tom Higley)",
+   "url": "https://badgoodbetter.substack.com/p/aiwu-midweek-top-5-in-ai-december-f4c",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "AI News - Dec 30, 2026 - AI Security, Governance and Chip Competition",
+   "publisher": "RIO Rundown",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-30-2026-ai-security-governance",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S6",
+   "section": "ai",
+   "title": "Anthropic Turns Off Claude Desktop Device-Check Test Aimed at Account Resellers",
+   "publisher": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/anthropic-turns-off-claude-desktop-device-check-test-aimed-a-f680914c",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S7",
+   "section": "ai",
+   "title": "China's top legislature mulls draft AI law",
+   "publisher": "China Daily (Xinhua)",
+   "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S8",
+   "section": "ai",
+   "title": "OpenAI News Today, December 30",
+   "publisher": "AI Weekly",
+   "url": "https://aiweekly.co/ai-news-today/openai-news",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "De 'Bali-tactiek' die De Wever toepaste op Rousseau: expert onthult wat daarachter kan zitten",
+   "publisher": "Mancho",
+   "url": "https://mancho.be/2026/12/30/carl-devos-vooruit-de-wever-rousseau-bali/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "Bart De Wever essuie encore un refus de la part de Vooruit",
+   "publisher": "La DH",
+   "url": "https://www.dhnet.be/actu/belgique/2026/12/29/bart-de-wever-essuie-encore-un-refus-de-la-part-de-vooruit-on-est-dans-un-stade-ultime-de-dramatisation-QX6SXQOQENESTJQAXFCEU7WPAM/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "Vooruit verwerpt ook nieuw begrotingsvoorstel van De Wever",
+   "publisher": "Business AM",
+   "url": "https://businessam.be/vooruit-verwerpt-ook-nieuw-begrotingsvoorstel-van-de-wever-ondanks-toegevingen-op-vlak-van-loonindexering-en-gezondheidszorg",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "Rousseau sluit verkiezingen niet uit",
+   "publisher": "Business AM",
+   "url": "https://businessam.be/rousseau-sluit-verkiezingen-niet-uit-en-legt-de-verantwoordelijkheid-voor-de-mislukte-begrotingsonderhandelingen-bij-de-wever",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "EU budget, car rules and farm animals: what Ireland leaves on Lithuania's to-do list",
+   "publisher": "EU Perspectives",
+   "url": "https://euperspectives.eu/2026/12/eu-budget-car-rules-and-farm-animals-what-ireland-leaves-on-lithuanias-to-do-list/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "S14",
+   "section": "politics",
+   "title": "Security, competitiveness and Ukraine: Lithuania's agenda for Europe",
+   "publisher": "Euronews",
+   "url": "https://euronews.com/2026/12/08/security-competitiveness-and-ukraine-lithuanias-agenda-for-europe",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "S15",
+   "section": "politics",
+   "title": "New Ukraine peace talks possible in January, Kremlin says",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S16",
+   "section": "politics",
+   "title": "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire",
+   "publisher": "ABC News",
+   "url": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S17",
+   "section": "politics",
+   "title": "US ramps up pressure on Cuba in 2026 while keeping diplomatic track open",
+   "publisher": "Voice of America",
+   "url": "https://www.voanews.com/a/us-ramps-up-pressure-on-cuba-in-2026-while-keeping-diplomatic-track-open/8241050.html",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "Elia Reports Belgium Electricity Use up 4.6 Percent to 83.9 Terawatt-Hours",
+   "publisher": "World Today News",
+   "url": "https://www.world-today-news.com/elia-reports-belgium-electricity-4-6-percent-83-9/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "S19",
+   "section": "energy",
+   "title": "Belgium Launches New Tender for First Princess Elisabeth Zone Offshore Wind Farm",
+   "publisher": "Offshore Wind",
+   "url": "https://www.offshorewind.biz/2026/12/21/belgium-launches-new-tender-for-first-princess-elisabeth-zone-offshore-wind-farm",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "S20",
+   "section": "energy",
+   "title": "Belgium's nuclear future to be decided by June 2027",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/2448135/belgiums-nuclear-future-to-be-decided-by-june-2027",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "S21",
+   "section": "energy",
+   "title": "EU tariffs and sanctions end Russian LNG imports: Last shipment left port",
+   "publisher": "AL Circle",
+   "url": "https://www.alcircle.com/news/eu-tariffs-and-sanctions-end-russian-lng-imports-last-shipment-left-port-122578",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S22",
+   "section": "energy",
+   "title": "European gas edges lower near 4-month lows yet caps best year since 2021",
+   "publisher": "Yahoo Finance (Investing.com)",
+   "url": "https://finance.yahoo.com/energy/articles/european-gas-edges-lower-near-130116285.html",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S23",
+   "section": "energy",
+   "title": "EU household gas prices could rise further in 2027",
+   "publisher": "IEEFA",
+   "url": "https://ieefa.org/resources/eu-household-gas-prices-could-rise-further-2027",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "S24",
+   "section": "term",
+   "title": "Belgium sets date for relaunch of 700MW offshore wind tender",
+   "publisher": "Splash247",
+   "url": "https://splash247.com/belgium-sets-date-for-relaunch-of-700mw-offshore-wind-tender/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "S25",
+   "section": "energy",
+   "title": "Europe Loses Russian LNG Under Long-Term Contracts on Jan. 1, With Storage at a Record Low for December. Gas Prices Are Falling Anyway",
+   "publisher": "FinancialMarkets",
+   "url": "https://www.financialmarkets.com/article/europe-loses-russian-lng-under-long-term-contracts-on-jan-1-with-storage-at-a-re",
+   "date": "2026-12-20"
+  }
+ ]
+}
