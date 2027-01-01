@@ -1,0 +1,149 @@
+{
+ "date": "2027-01-01",
+ "sources": [
+  {
+   "id": "S1",
+   "section": "ai",
+   "title": "US AI Chip Bill Set to Become Law: What IT Teams Should Check",
+   "publisher": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "S2",
+   "section": "ai",
+   "title": "Trump says he won't sign chips export control bill; it will still become law",
+   "publisher": "Spectrum News (Associated Press)",
+   "url": "https://spectrumlocalnews.com/snplus/politics/2026/12/28/chip-export-controls-to-become-law-without-trump-signature",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "S3",
+   "section": "ai",
+   "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments",
+   "publisher": "Microsoft Official Blog",
+   "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+   "date": "2026-10-12"
+  },
+  {
+   "id": "S4",
+   "section": "ai",
+   "title": "AI News - Dec 31, 2026 - AI Chip Geopolitics and Security Risks",
+   "publisher": "RIO Rundown",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-31-2026-ai-chip-geopolitics",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "S5",
+   "section": "ai",
+   "title": "Alibaba brings long image-edit chains to developers",
+   "publisher": "AI Affairs",
+   "url": "https://www.aiaffairs.com/technology/alibaba-qwen-image-3-5-long-edit-chains-developers/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S6",
+   "section": "ai",
+   "title": "Anthropic foils break-in attempts amid Gemini code theft",
+   "publisher": "AI Affairs",
+   "url": "https://www.aiaffairs.com/news/anthropic-break-in-attempts-google-gemini-code-theft/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S7",
+   "section": "politics",
+   "title": "Bélgica despide 2026 en plena crisis de Gobierno y al borde de unas elecciones anticipadas",
+   "publisher": "Infobae (EFE)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/31/belgica-despide-2026-en-plena-crisis-de-gobierno-y-al-borde-de-unas-elecciones-anticipadas/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "S8",
+   "section": "politics",
+   "title": "Het is nee, Bart. De rode potloden worden al geslepen",
+   "publisher": "P-Magazine",
+   "url": "https://p-magazine.com/nl/articles/het-is-nee-bart-de-rode-potloden-worden-al-geslepen",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S9",
+   "section": "politics",
+   "title": "Belgian government collapses over budget deadlock, yet coalition partners eye immediate relaunch",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "S10",
+   "section": "politics",
+   "title": "What changes in 2027: Higher net pay for workers and reduced unemployment benefits",
+   "publisher": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2467863/what-changes-in-2027-higher-net-pay-for-workers-and-reduced-unemployment-benefits",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S11",
+   "section": "politics",
+   "title": "EU security and Ukraine's accession to top Lithuania's 2027 presidency agenda",
+   "publisher": "LRT",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "S12",
+   "section": "politics",
+   "title": "Lithuania takes over the ECOFIN on 1 January 2027",
+   "publisher": "Lithuanian Ministry of Finance",
+   "url": "https://finmin.lrv.lt/en/news/lithuania-takes-over-the-ecofin-on-1-january-2027-focus-on-ukraine-european-security-defence-and-competitiveness-mw3Q",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "S13",
+   "section": "politics",
+   "title": "Russia-Ukraine New Year's truce appears to hold",
+   "publisher": "Yahoo News (AFP)",
+   "url": "https://www.yahoo.com/news/world/articles/russia-ukraine-years-truce-appears-105358753.html",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "S14",
+   "section": "politics",
+   "title": "Ukraine, Russia Begin US-Brokered 48-Hour New Year Ceasefire",
+   "publisher": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/31/ukraine-russia-new-year-ceasefire/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "S15",
+   "section": "energy",
+   "title": "EU Ban on Russian LNG Starts January 1 as Two Loaded Yamal Carriers Still Lack Confirmed Destinations",
+   "publisher": "Energy News Beat",
+   "url": "https://energynewsbeat.co/exports/eu-ban-on-russian-lng-starts-january-1-as-two-loaded-yamal-carriers-still-lack-confirmed-destinations/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "S16",
+   "section": "energy",
+   "title": "European gas ends 2026 up 132% with storage far below its normal level",
+   "publisher": "Startup Fortune",
+   "url": "https://startupfortune.com/european-gas-ends-2026-up-132-with-storage-far-below-its-normal-level/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "S17",
+   "section": "energy",
+   "title": "Everything That Changes in Belgium From January 1, 2027: Salaries, Pensions, Energy and Health",
+   "publisher": "World Today Journal",
+   "url": "https://world-today-journal.com/everything-changes-belgium-january-1-2027-salaries-pensions-energy/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "S18",
+   "section": "energy",
+   "title": "Belgium's January 2027 changes: clearer energy bills, higher social tariffs, and new housing rules",
+   "publisher": "News Minimalist",
+   "url": "https://www.newsminimalist.com/articles/belgiums-january-2027-changes-clearer-energy-bills-higher-social-tariffs-and-new-housing-rules-d007f0c9",
+   "date": "2026-12-31"
+  }
+ ]
+}
